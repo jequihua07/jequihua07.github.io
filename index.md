@@ -3,7 +3,7 @@
 
 I am a Mechanical Engineering Major at California State University Fullerton and plan to graduate in 2029
 
-## Computer Science Projects 
+## Favorite CPSC 120L Labs
 
 My GitHub page is https://github.com/jequihua07/jequihua07.github.io.git
 
